@@ -1,0 +1,1 @@
+This page will explain some implementation details. Now, we are trying just to navigate between pages.[Go home.](Home)
