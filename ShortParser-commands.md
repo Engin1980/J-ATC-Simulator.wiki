@@ -17,6 +17,13 @@ More complex example:
 
 All following commands/notifications are case insensitive.
 
+To identify a plane you can also use a callsign shortcut, last 3/4 digits/characters of the callsign without a company prefix. Example:
+
+> EZY5495 ....
+> 5495 ....
+
+This shorcut can be used only if there are no two airplanes with different company and equivalent number as it is not then possible to distinguish between called planes.
+
 ## Available commands and notifications
 
 Commands are items used to order a plane to do something. Notification is only an information passed to a plane.
