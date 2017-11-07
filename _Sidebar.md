@@ -5,6 +5,6 @@
 ## Application manual
 
 ### In-game communication
-* [ATC communication](Atc-commands)
+* [ATC communication](ATC-communication)
 * [Plane communication](ShortParser-commands)
 * [System communication](System-commands)
