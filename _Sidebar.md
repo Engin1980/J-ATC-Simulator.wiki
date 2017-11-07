@@ -6,5 +6,5 @@
 
 ### In-game communication
 * [ATC communication](Atc-commands)
-* [Plane commands](ShortParser-commands)
-* [System commands](System-commands)
+* [Plane communication](ShortParser-commands)
+* [System communication](System-commands)
