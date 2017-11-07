@@ -8,8 +8,8 @@ So far the both-side communication is limited only to requesting/confirming airp
 To the CTR, an airplane can be switched only if it is departing and has achieved minimal requested altitude (this value is specified in Area XML file), typically over FL100. To the TWR, an airplane can be switched only if it arrival which is cleared for any kind of approach and established in it. 
 
 Switching is done by entering command in form {prefix}{squawk}, where:
-* + (plus symbol) - is a prefix used to communicate with CTR
-* - (minus symbol) - is a prefix used to communicate with TWR
+* "+" (plus symbol) - is a prefix used to communicate with CTR
+* "-" (minus symbol) - is a prefix used to communicate with TWR
 
 There is no space between prefix and squawk code. Example:
 
@@ -25,8 +25,8 @@ Control ATC is trying to switch a plane to you if it is arriving and had descend
 Information that any ATC is trying to switch an airplane to you is displayed including airplane squawk code and callsign. If you do not confirm switch request, it will be repeated.
 
 To confirm the request, just use the syntax {prefix}{squawk}., where:
-* + (plus symbol) - is a prefix used to communicate with CTR
-* - (minus symbol) - is a prefix used to communicate with TWR
+* "+" (plus symbol) - is a prefix used to communicate with CTR
+* "-" (minus symbol) - is a prefix used to communicate with TWR
 
 There is no space between prefix and squawk code. Example:
 > +0192
