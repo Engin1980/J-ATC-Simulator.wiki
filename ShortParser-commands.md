@@ -2,6 +2,8 @@
 
 _ShortParser_ is a current default parser used to parse commands ordered by user for Airplanes. This parser is also used to parse SID/STAR routing from the XML area file. 
 
+## How to enter a command
+
 To order a command/notification to a plane, enter plane's callsign and commands, all separated by spaces only (no commas, dots, etc.). Simple examples:
 
 > EZY2034 DM 50
@@ -15,23 +17,86 @@ More complex example:
 
 All following commands/notifications are case insensitive.
 
-Current available commands are:
+## Available commands and notifications
 
-**heading**
+Commands are items used to order a plane to do something. Notification is only an information passed to a plane.
 
-* FH ### - turn to exact heading
-* TL ### - turn left to heading
-* TR ### - turn right to heading
+### Commands
 
-**altitude**
+**Heading / directs**
 
-* MA - maintain current altitude
-* CM - climb to altitude or flight level (value is always entered as FL, even if under transition altitude, eg. CM 20 means climb to 2000ft)
-* DM - descend to altitude or flight level (see remark in CM command)
+Heading commands are always followed by heading values as a three-digit value.
 
-**speed**
+* FH {three-digit-value} - turn to exact heading
+* TL {three-digit-value} - turn left to heading
+* TR {three-digit-value} - turn right to heading
+* PD {navaid-name} - proceed direct to navaid (and abort all other routing, including SID/STAR/transition orders)
+* SH {navaid-name} - take a shortcut to the navaid (and then continue on your current routing, used to shortcut SIDs/STARs)
 
-nothing
+> EZY5495 TL 230
+> EZY5495 PD LOMKI
 
+**Altitude**
+
+Altitude values are always entered in hundred feet. The entered value is automatically converted in the meaning of altitude/flight level. A user has not to deal with this conversion.
+
+* MA {integer-value} - maintain current altitude
+* CM {integer-value} - climb to altitude or flight level
+* DM {integer-value} - descend to altitude or flight level (see remark in CM command)
+
+> EZY5495 DM 50
+
+**Speed**
+
+Speed values are entered as an integer value in knots.
+
+* SE {integer-value} - achieve and keep the ordered speed
+* SM {integer-value} - keep speed at most the ordered value
+* SL {integer-value} - keep speed at least the ordered value
+* SR - resume own speed (used to cancel previously ordered speed by Atc or STAR/transition).
+
+> EZY5495 SM 210
+> EZY5495 SR
+
+**Contacting other ATCs**
+
+Contacting another ATC can be ordered to an airplane only after its switching has been previously confirmed by the other ATC.
+
+* CC - contact center (CTR)
+* CT - contact tower (TWR)
+
+> EZY5495 ct
+
+**Approach clearance**
+
+Approach clearance can be given according to a runway in use and to an available kind of approach supported by the runway equipment.
+
+* C {kind} {runway} - gives airplane approach clearance and allow the airplane to follow the approach path.  For {kind} explanation see following paragraph. Runway designator is simple runway character marking.
+
+There are following kinds of approach:
+* I - ILS cat I
+* II - ILS cat II
+* III - ILS cat III
+* G - GPS-based approach
+* V - VOR-based approach (typically VOR-DME)
+* R - runway visual approach
+
+> EZY5495 C I 24 
+> EZY5495 C III 24
+> EZY5495 C R 24
+
+**Holding**
+
+For holding you can use either published holds specified in Area XML file, or own holding patterns. Aircraft is holding until new heading or proceed-direct command is ordered.
+
+* H P {navaid-name} - hold over specified navaid as published in Area XML file.
+* H {navaid-name} {three-digit-heading} {turn-direction} - hold over a specified navaid with specified inbound heading. Turn direction can be left (L) or right (R).
+
+> EZY5495 H P ERASU
+> EZY5495 H ERASU 290 L
+
+## Notifications
 Current avilable notifications are:
-* rc - to confirm radar contact.
+* RC - to confirm radar contact after ATC switch. Airplane without confirmed radar contact refuses to follow orders.
+
+> EZY5495 RC
