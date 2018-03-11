@@ -22,6 +22,12 @@ EZY 5495
 </pre>
 That means EZY 5495 is climbing (arrow ↑) through FL56 to FL80, the current indicated sped is 247kts, squawk (used when hanging off to another controller) is 1203 and airplane type is Airbus A319.
 
+There are also messages visible on the main radar screen. There are four types of messages:
+* time - in the top left corner
+* messages from airplanes - in the bottom left corner
+* messages from other atcs - in the bottom right corner
+* system messages - in the top right corner
+
 ## Flight strip panel
 In this panel there are information about all active flights in the area. The background color indicates responsible atc.
 
