@@ -1,7 +1,6 @@
 This page describes how a departure should be handled.
 
-# Switch from TWR to approach
-
+# Switch from Tower ATCto Approach ATC
 When an airplane arrives at a holding point and is ready to departure, Tower ATC will ask Approach ATC for a permission to switch. You will get a message like
 <pre>
 0221 (RYR 18B) to you [LKPR_TWR]
