@@ -12,4 +12,5 @@
 ### In-game communication
 * [ATC communication](ATC-communication)
 * [Plane communication](ShortParser-commands)
+   * [Conditional & sequence commands](Conditional-commands,-commands-joining-(sequences))
 * [System communication](System-commands)
