@@ -16,3 +16,7 @@
 * [System communication](System-commands)
 
 ## XML files content
+* [Fleet](Fleet-xml-file)
+* Traffic
+* Area
+* Startup settings
