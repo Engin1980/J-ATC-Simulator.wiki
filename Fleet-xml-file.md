@@ -42,6 +42,7 @@ The meaning of placeholders:
 This data can be e.g. extracted from [Airfleets avaition](http://www.airfleets.net/home/ web) web.
 
 # Example
+<pre>
 &lt;?xml version="1.0" encoding="UTF-8"?&gt;
 &lt;fleets&gt;
   &lt;company icao="EZY"&gt;
@@ -59,3 +60,4 @@ This data can be e.g. extracted from [Airfleets avaition](http://www.airfleets.n
     &lt;/types&gt;
   &lt;/company&gt;
 &lt;/fleet&gt;
+</pre>
