@@ -38,9 +38,11 @@ CSA203 DM 50 PD ERASU AN ERASU TR 150 DM 40 AA 40 TR 210 C I 24
 It is important that the command is firstly processed as sequences:
 1. CSA203 DM 50 PD ERASU
 2. CSA203 AN ERASU TR 150 DM 40 AA 40 TR 210 C I 24
-The comples 2. command is decomposed at the moment when ERASU is reached, to:
+
+The complex 2. command is decomposed at the moment when ERASU is reached, to:
 2.a. CSA203 TR 150 DM 40
 2.b. CSA203 AA 40 TR 210 C I 24
+
 And again, when CSA203 descends to altitude 4000 ft, the last sequence is processed
 2.a.i CSA203 TR 210 C I 24
 
