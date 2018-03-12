@@ -1,6 +1,6 @@
 This page describes the content of a fleet file.
 
-# What is a file good for
+# The purpose of the file
 This file defines the fleet of the airline companies. It is used when a traffic generator needs to generate a new random movement and needs to pick appropriate airplane type for the company.
 
 # Syntax of the file
@@ -59,5 +59,5 @@ This data can be e.g. extracted from [Airfleets avaition](http://www.airfleets.n
       &lt;type name="ATR72" weight="5"/&gt;
     &lt;/types&gt;
   &lt;/company&gt;
-&lt;/fleet&gt;
+&lt;/fleets&gt;
 </pre>
