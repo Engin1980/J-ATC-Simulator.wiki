@@ -37,18 +37,16 @@ CSA203 DM 50 PD ERASU AN ERASU TR 150 DM 40 AA 40 TR 210 C I 24
 ... saying that "CSA 203, descend to 5000ft, proceed direct to ERASU, when passing ERASU turn right to heading 150 and descend to 4000ft. When passing 4000ft turn right to heading 210 and at the same moment you are cleared for ILS I approach runway 24".
 It is important that the command is firstly processed as sequences:
 1. CSA203 DM 50 PD ERASU
-2. CSA203 AN ERASU TR 150 DM 40 AA 40 TR 210 C I 24
+1. CSA203 AN ERASU TR 150 DM 40 AA 40 TR 210 C I 24 
 
 The complex 2. command is decomposed at the moment when ERASU is reached, to:
-2.a. CSA203 TR 150 DM 40
-2.b. CSA203 AA 40 TR 210 C I 24
+1. CSA203 TR 150 DM 40
+2. CSA203 AA 40 TR 210 C I 24. 
 
 And again, when CSA203 descends to altitude 4000 ft, the last sequence is processed
-2.a.i CSA203 TR 210 C I 24
+1. CSA203 TR 210 C I 24
 
 That means that every conditional commands makes all the rest of the command line as a consequent.
-
-
 
 # Sequence commands
 Sequence commands are an extension of conditional commands. They are based on the specific command T - "then", which relates to the previous command in a sequence line and converts it into the condition commands. For example
