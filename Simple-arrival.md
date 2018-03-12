@@ -41,7 +41,7 @@ When the runway supports ILS approach, you can enter the approach using command 
 </pre>
 For visual approach, you can say
 <pre>
-2042 C V 24
+2042 C R 24
 </pre>
 The airplane will confirm the command (of rejects if the position is not suitable) and automatically adjusts speed, heading and altitude if necessary.
 
