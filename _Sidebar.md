@@ -10,9 +10,10 @@
 * [Simple departure tutorial](Simple-departure-tutorial)
 
 ### In-game communication
+* [General message sending](General-information-about-sending-messages)
 * [ATC communication](ATC-communication)
 * [Plane communication](ShortParser-commands)
-   * [Conditional & sequence commands](Conditional-&-sequence-commands)
+  * [Conditional & sequence commands](Conditional-&-sequence-commands)
 * [System communication](System-commands)
 
 ## XML files content
