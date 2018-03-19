@@ -12,24 +12,24 @@ So, the Approach ATC has not to confirm the maintenance, but the confirmation al
 # The procedure
 
 When a maintenance is comming, the Tower ATC will inform the approach with the message like:
-<pre> The runway 26L has scheduled maintenance at 7:42 expected for 5 minutes. [EGKK_TWR] </pre>
+<pre> The runway 08R-26L has scheduled maintenance at 7:42 expected for 5 minutes. [EGKK_TWR] </pre>
 
 From now, the Approach TWR can "force" the maintenance begin time by sending the command
 <pre> -RWYCHECK DO 26L </pre>
-... saying to the Tower ATC that he can "do" the maintenance for the runway 26L.
+... saying to the Tower ATC that he can "do" the maintenance for the runway 08R-26L (08R or 26L can be used to refer to the runway 08R-26L).
 
 Then the Tower ATC will confirm the "do" command by information that the maintenance will start as soon as possible when able:
-<pre> The maintenance of the runway 26L is approved and will start shortly. [EGKK_TWR]</pre>
+<pre> The maintenance of the runway 08R-26L is approved and will start shortly. [EGKK_TWR]</pre>
 
 The Approach ATC should no more send aircrafts on the approach as they may go around when the runway become closed.
 
 Some seconds to minutes later the Tower ATC starts the maintenace:
-<pre> Maintenance of the runway 26L is now in progress. [EGKK_TWR]</pre>
+<pre> Maintenance of the runway 08R-26L is now in progress. [EGKK_TWR]</pre>
 
 While in maintenance, no aircraft can enter the runway. However, the Tower ATC **will still asks switching of departing airplanes**. They will then wait on a holding point until the runway is reopened.
 
 Once the maintenance is closed and the runway is reopened, the message will be:
-<pre>Maintenance of the runway %s has ended. [EGKK_TWR]</pre>
+<pre>Maintenance of the runway 08R-26L has ended. [EGKK_TWR]</pre>
 
 In the same time the new maintenance for the runway is scheduled and the Approach ATC will be informed about it 30 minutes before its beginning.
 
