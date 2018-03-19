@@ -13,7 +13,7 @@ So, the Approach ATC has not to confirm the maintenance, but the confirmation al
 
 # The procedure
 
-When a maintenance is comming, the Tower ATC will inform the approach with the message like:
+When a maintenance is coming, the Tower ATC will inform the approach with the message like:
 <pre> The runway 08R-26L has scheduled maintenance at 7:42 expected for 5 minutes. [EGKK_TWR] </pre>
 
 From now, the Approach TWR can "force" the maintenance begin time by sending the command
@@ -21,7 +21,7 @@ From now, the Approach TWR can "force" the maintenance begin time by sending the
 ... saying to the Tower ATC that he can "do" the maintenance for the runway 08R-26L (08R or 26L can be used to refer to the runway 08R-26L).
 
 Then the Tower ATC will confirm the "do" command by information that the maintenance will start as soon as possible when able:
-<pre> The maintenance of the runway 08R-26L is approved and will start shortly. [EGKK_TWR]</pre>
+<pre> Maintenance of the runway 08R-26L is approved and will start shortly. [EGKK_TWR]</pre>
 
 The Approach ATC should no more send aircrafts on the approach as they may go around when the runway become closed.
 
