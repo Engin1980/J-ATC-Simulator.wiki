@@ -1,5 +1,7 @@
 This page describes how a runway check and maintenance is invoked and processed.
 
+*Remark: Note that as all commands are send to the Tower ATC, they are prefixed with the "-" (minus) character. Sending this commands to the Center ATC has no effect.*
+
 # Background mechanism
 The Tower ATC keeps information about all active runways in the simulation and their scheduled maintenance. Maintenance can be common, scheduled cca every 4 hours, or nonstandard, invoked by weather (snow on the runway) or other issues (e.g. emergencies). When a runway maintenance is in progress, the runway is closed and no landings or departures are possible.
 
