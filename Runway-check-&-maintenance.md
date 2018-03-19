@@ -18,7 +18,7 @@ When a maintenance is coming, the Tower ATC will inform the approach with the me
 
 From now, the Approach TWR can "force" the maintenance begin time by sending the command
 <pre> -RWYCHECK DO 26L </pre>
-... saying to the Tower ATC that he can "do" the maintenance for the runway 08R-26L (08R or 26L can be used to refer to the runway 08R-26L).
+... saying to the Tower ATC that he can "do" (= start anytime) the maintenance for the runway 08R-26L (08R or 26L can be used to refer to the runway 08R-26L).
 
 Then the Tower ATC will confirm the "do" command by information that the maintenance will start as soon as possible when able:
 <pre> Maintenance of the runway 08R-26L is approved and will start shortly. [EGKK_TWR]</pre>
