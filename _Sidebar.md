@@ -1,6 +1,7 @@
 ## Code description
 
-(none)
+* Commands
+  * [After-commands](After-commands-principle-and-adjusting)
 
 ## Application manual
 
