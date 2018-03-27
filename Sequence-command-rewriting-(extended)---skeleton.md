@@ -2,10 +2,12 @@ This page describes the behaviour of previously confirmed sequence commands when
 
 Sequence may look like:
 <pre>
+"rt":
 AN A PD B
 AN B SL 220
 AN B PD C
 AN C PD D
+"ex":
 AA 80 SL 250
 AN C SL 190
 </pre> 
@@ -13,8 +15,29 @@ AN C SL 190
 
 Modifications:
 
+* "rt" commands do not affect others
+
+<table>
+<tr>
+<th>Source</th>
+<th>Command</th>
+<th>Sequence "tr" effect</th>
+<th>Sequence "ex" effect</th>
+</tr>
+
+<tr>
+<td>-</td>
+<td>PD/FH/H</td>
+<td>delete all</td>
+<td>
+delete ?->PD/FH/H<br/>
+delete AN->?
+</td>
+</tr>
+</table>
+
 1) <code>PD / H / FH</code>
-- deletes all commands in "route" list of <code>AN->?</code>, <code>?->FH/PD/H</code>
+- deletes all commands in "route" list of <code>AN->?</code>, <code>?->FH/PD/H</code> of different context
 
 2) <code>CM/DM</code>
 - deletes all <code>?->CM/DM</code> higher (for apps) or lower (for deps) than current
