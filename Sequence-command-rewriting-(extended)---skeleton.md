@@ -36,6 +36,12 @@ none
 </td>
 </tr>
 
+<tr>
+<td colspan="4">
+<hr />
+</td>
+</tr>
+
 
 <tr>
 <td>2.</td>
@@ -91,6 +97,19 @@ add all consequences from following AS->? to previous command
 </td>
 <td>
 delete ?->SL/SM/SR
+</td>
+</tr>
+
+
+<tr>
+<td>12.</td>
+<td>-</td>
+<td>C</td>
+<td>
+delete all
+</td>
+<td>
+delete all
 </td>
 </tr>
 
@@ -158,6 +177,18 @@ add all consequences from following AS->? to previous command
 </td>
 <td>
 delete all ?->SL/SM/SR
+</td>
+</tr>
+
+<tr>
+<td>13.</td>
+<td>ex</td>
+<td>C</td>
+<td>
+delete all
+</td>
+<td>
+delete all
 </td>
 </tr>
 
