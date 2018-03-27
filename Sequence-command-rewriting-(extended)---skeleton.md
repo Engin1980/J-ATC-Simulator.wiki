@@ -13,13 +13,16 @@ AN C SL 190
 
 Modifications:
 
-<code>PD / H / FH</code>
+1) <code>PD / H / FH</code>
 - deletes all commands in "route" list of <code>AN->?</code>, <code>?->FH/PD/H</code>
 
-<code>CM/DM</code>
-- deletes all <code>?->CM/DM</code>
+2) <code>CM/DM</code>
+- deletes all <code>?->CM/DM</code> higher (for apps) or lower (for deps) than current
 
-<code>SL/SM</code>
+3) <code>SL/SM</code>
+- deletes all <code>?->SL/SM/SR</code> faster (for apps) or slower (for deps) than current. SR are retained.
+
+4) <code>SR</code>
 - deletes all <code>?->SL/SM/SR</code>
 
 Modifications II:
