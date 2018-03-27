@@ -1,21 +1,18 @@
-This page describes the behavior of previously confirmed sequence commands when new commands are inserted.
+This page describes the behaviour of previously confirmed sequence commands when new commands are inserted.
 
-Sequence may look like:
-<pre>
-"rt":
-AN A PD B
-AN B SL 220
-AN B PD C
-AN C PD D
-"ex":
-AA 80 SL 250
-AN C SL 190
-</pre> 
+# Main implementation
 
+The After-commands (conditional commands) has two inner sets:
+* rt - route : representing route commands like SID, STAR, IAF->FAF or GA commands
+* ex - extended : representing conditional (after) commands added by an ATC (user) during the flight
 
-Modifications:
+Firstly the "ex" conditions are checked and processed, then "rt" is processed.
 
-* "rt" commands do not affect others
+# Commands rewriting/adjusting
+
+When commands are entered, they might affect the existing after-commands. E.g. when an airplane got PD command to some navaid, its route is canceled.
+
+The following table shows what happens when a command of specific type occurs and how it does affect the existing after sets.
 
 <table>
 <tr>
