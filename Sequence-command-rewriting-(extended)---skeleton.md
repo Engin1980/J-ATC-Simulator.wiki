@@ -34,6 +34,42 @@ delete ?->PD/FH/H<br/>
 delete AN->?
 </td>
 </tr>
+
+<tr>
+<td>-</td>
+<td>CM/DM</td>
+<td>none</td>
+<td>
+delete ?->CM/DM higher then value (for app)
+</td>
+</tr>
+
+<tr>
+<td>-</td>
+<td>SL/SM</td>
+<td>
+delete ?->SL/SM higher then value (for app)
+</td>
+<td>
+delete ?->SL/SM higher then value (for app)
+</td>
+</tr>
+
+<tr>
+<td>-</td>
+<td>SR</td>
+<td>
+delete ?->SL/SM higher then value (for app)<br/>
+add all AS->? to previous command
+</td>
+<td>
+delete ?->SL/SM/SR
+</td>
+</tr>
+
+TODO: application of something from "rt" should delete everything before
+
+
 </table>
 
 1) <code>PD / H / FH</code>
