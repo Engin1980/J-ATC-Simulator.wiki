@@ -37,6 +37,16 @@ delete AN->?
 
 <tr>
 <td>-</td>
+<td>SH</td>
+<td>delete all before shortcut point, apply alti/speed restritions immediatelly</td>
+<td>
+delete ?->PD/FH/H<br/>
+delete AN->?
+</td>
+</tr>
+
+<tr>
+<td>-</td>
 <td>CM/DM</td>
 <td>none</td>
 <td>
@@ -64,6 +74,34 @@ add all AS->? to previous command
 </td>
 <td>
 delete ?->SL/SM/SR
+</td>
+</tr>
+
+<tr>
+<td colspan="4">
+<hr />
+</td>
+</tr>
+
+<tr>
+<td>ex</td>
+<td>PD/FH/H</td>
+<td>
+delete all
+</td>
+<td>
+none
+</td>
+</tr>
+
+<tr>
+<td>ex</td>
+<td>SH</td>
+<td>
+delete all
+</td>
+<td>
+none
 </td>
 </tr>
 
