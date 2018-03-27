@@ -32,5 +32,13 @@ AA 80 SL 250
 AN C SL 190
 </pre> 
 
-<code>AA -> ?/code>
--
+<code>AA -> PD/FH/H</code>
+- deletes all <code>?->FH/PD/H</code> commands (except connected following ones), however not when inserted, but when applied
+<code>AA -> ? (other)</code>
+- deletes nothing
+
+<code>AN -> PD/FH/H</code>
+- deletes all following commands from the same navaid
+
+<code>AN -> CM/DM</code>
+- deletes all CM/DM consequences higher than current
