@@ -1,4 +1,4 @@
-This page describes the behaviour of previously confirmed sequence commands when new commands are inserted.
+This page describes the behavior of previously confirmed sequence commands when new commands are inserted.
 
 Sequence may look like:
 <pre>
@@ -19,6 +19,7 @@ Modifications:
 
 <table>
 <tr>
+<th>No.</th>
 <th>Source</th>
 <th>Command</th>
 <th>Sequence "tr" effect</th>
@@ -26,6 +27,17 @@ Modifications:
 </tr>
 
 <tr>
+<td>1.</td>
+<td>rt</td>
+<td>any</td>
+<td>remove all previous route commands</td>
+<td>
+none
+</td>
+</tr>
+
+<tr>
+<td>2.</td>
 <td>-</td>
 <td>PD/FH/H</td>
 <td>delete all</td>
@@ -36,6 +48,7 @@ delete AN->?
 </tr>
 
 <tr>
+<td>3.</td>
 <td>-</td>
 <td>SH</td>
 <td>delete all before shortcut point, apply alti/speed restritions immediatelly</td>
@@ -46,31 +59,34 @@ delete AN->?
 </tr>
 
 <tr>
+<td>4.</td>
 <td>-</td>
 <td>CM/DM</td>
 <td>none</td>
 <td>
-delete ?->CM/DM higher then value (for app)
+delete ?->CM/DM higher than value (for app)
 </td>
 </tr>
 
 <tr>
+<td>5.</td>
 <td>-</td>
 <td>SL/SM</td>
 <td>
-delete ?->SL/SM higher then value (for app)
+delete ?->SL/SM higher than value (for app)
 </td>
 <td>
-delete ?->SL/SM higher then value (for app)
+delete ?->SL/SM higher than value (for app)
 </td>
 </tr>
 
 <tr>
+<td>6.</td>
 <td>-</td>
 <td>SR</td>
 <td>
-delete ?->SL/SM higher then value (for app)<br/>
-add all AS->? to previous command
+delete ?->SL/SM<br/>
+add all consequences from following AS->? to previous command
 </td>
 <td>
 delete ?->SL/SM/SR
@@ -84,6 +100,7 @@ delete ?->SL/SM/SR
 </tr>
 
 <tr>
+<td>7.</td>
 <td>ex</td>
 <td>PD/FH/H</td>
 <td>
@@ -95,18 +112,53 @@ none
 </tr>
 
 <tr>
+<td>8.</td>
 <td>ex</td>
 <td>SH</td>
 <td>
-delete all
+delete all before shortcut point, apply alti/speed restritions immediatelly
 </td>
 <td>
 none
 </td>
 </tr>
 
-TODO: application of something from "rt" should delete everything before
+<tr>
+<td>9.</td>
+<td>ex</td>
+<td>CM/DM</td>
+<td>
+none
+</td>
+<td>
+delete ?->CM/DM higher than value (for app)
+</td>
+</tr>
 
+<tr>
+<td>10.</td>
+<td>ex</td>
+<td>SL/SM</td>
+<td>
+none
+</td>
+<td>
+delete ?->SL/SM faster than value (for app)
+</td>
+</tr>
+
+<tr>
+<td>11.</td>
+<td>ex</td>
+<td>SR</td>
+<td>
+delete ?->SL/SM<br/>
+add all consequences from following AS->? to previous command
+</td>
+<td>
+delete all ?->SL/SM/SR
+</td>
+</tr>
 
 </table>
 
