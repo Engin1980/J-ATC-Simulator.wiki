@@ -8,7 +8,7 @@ At this wiki, you can aim at two different areas:
 
 * J Atc Simulator manual (for users)
 * [J Atc Simulator implementation documentation (for developers)](Implementation-details)
-Both are under construction now, for more info look at the navigation menu on the right side.
+Both are under construction now. For more info, look at the navigation menu on the right side.
 
 ## Features
 ### Implemented
@@ -21,11 +21,16 @@ Both are under construction now, for more info look at the navigation menu on th
 * FL100 airplane 250kts speed restriction
 * Modularity - areas, airports, traffic, radar display settings in XML files, configurable, extendable.
 * Separation checking
-
-### Scheduled
 * Real weather downloading
-* Parallel runway/multi-runway support
 * Emergencies
 * Runway closing for checks/snow removal
 * Diverts
-* Statistics and scoring
+
+### Scheduled
+* Parallel runway/multi-runway support
+* Statistics and scoring (partially done)
+* Weather (storms) effects & avoiding
+
+### Download
+
+Go to the [releases](https://github.com/Engin1980/J-ATC-Simulator/releases) page to get the newest release.
