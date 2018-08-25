@@ -1,8 +1,3 @@
-## Code description
-
-* Commands
-  * [After-commands](After-commands-principle-and-adjusting)
-
 ## Simulattion manual (for users)
 
 ### Overall information
@@ -19,6 +14,11 @@
 * [System communication](System-commands)
 
 ## Developer notes
+
+### Code description
+
+* Commands
+  * [After-commands](After-commands-principle-and-adjusting)
 
 ### XML files content
 * [Fleet](Fleet-xml-file)
