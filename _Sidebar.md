@@ -3,7 +3,7 @@
 * Commands
   * [After-commands](After-commands-principle-and-adjusting)
 
-## Application manual
+## Simulattion manual (for users)
 
 ### Overall information
 * [Main page description](Main-application-page-description-(Swing-SDI))
@@ -18,7 +18,9 @@
   * [Conditional & sequence commands](Conditional-&-sequence-commands)
 * [System communication](System-commands)
 
-## XML files content
+## Developer notes
+
+### XML files content
 * [Fleet](Fleet-xml-file)
 * Traffic
 * Area
