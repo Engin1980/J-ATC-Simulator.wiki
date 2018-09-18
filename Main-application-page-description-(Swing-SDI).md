@@ -50,6 +50,32 @@ There are several things visible on the radar panel:
 
 The visibility of many aforementioned elements can be adjusted in the radar top panel.
 
+### Radar panel visible items control
+[[images/radarPanel.jpg]]
+
+The panel at the top of the radar screen is used to control the displayed items in the label. The available items are: 
+* Cntr - show/hide country borders
+* CTR - show/hide CTR
+* TMA - show/hide TMA(s)
+* MRVA - show/hide MRVA
+* MRVA(lbl) - show/hide MRVA minimal altitudes
+* PROH - show/hide prohibited and restricted areas
+* PROH(lbl) - show/hide prohibited and restricted areas altitude ranges
+* VOR - show/hide VORs
+* NDB - show/hide NDBs
+* FIX - show/hide all FIXes
+* FIX-R - show/hide FIXes on the active SIDs/STARs/transitions
+* FIX-M - show/hide minor (not important) FIXes
+* AIP - show/hide other local airports
+* SID - show/hide SIDs; by the right mouse click, custom SIDs can be selected
+* STAR - show/hide STARs/transitions; by the right mouse click, custom STARs/transitions can be selected
+* Apps - show/hide approach lines for active runway(s); by the right mouse click, custom approaches can be selected
+* P(rngs) - show/hide airplane distance rings
+* P(hdg) - show/hide an airplane heading line
+* P(hist) - show/hide airplane history dots
+
+New element can be added during the development.
+
 ## Flight strip panel
 [[images/strips.jpg]]
 
