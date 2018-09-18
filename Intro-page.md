@@ -1,4 +1,4 @@
-[[images/mainPage.jpg]]
+[[images/introPage.jpg]]
 
 The intro page is shown after the application startup. It contains a set of buttons:
 * Adjust app settings - this button shows a form to adjust the startup simulation settings, like source files, current airport, weather, traffic and others simulation settings.
