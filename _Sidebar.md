@@ -1,10 +1,12 @@
-## Simulattion manual (for users)
+## Manual for users
 
-### Overall information
-* [Intro page](Intro-page)
-* [Main page description](Main-application-page-description-(Swing-SDI))
-* [Simple arrival tutorial](Simple-arrival)
-* [Simple departure tutorial](Simple-departure-tutorial)
+### App pages description
+ * [Intro page](Intro-page)
+ * [Startup settings page](Startup-settings-page)
+ * [Main page](Main-application-page-description-(Swing-SDI))
+### Tutorials
+ * [Simple arrival tutorial](Simple-arrival)
+ * [Simple departure tutorial](Simple-departure-tutorial)
 
 ### In-game communication
 * [General message sending](General-information-about-sending-messages)
