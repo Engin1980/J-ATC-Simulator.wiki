@@ -67,3 +67,17 @@ This panel defines the custom traffic settings. There are several options availa
 * Plane weights - this set of numerical text boxes is used to define weights for plane A-B-C-D categories. The higher the value, the higher is the probability of the category. If the value is set to 0, the category will be ommited.
 
 Note that the generated movement is generated against all this settings in the cooperation company fleets (see fleet-xml-file) and airplane types (see airplane-type-xml-file). So those values are taken only as a preference, not mandatory settings.
+
+### Custom traffic movements per hour
+
+[[images/startupCustomTraffic.jpg]]
+
+Custom traffic movements per hour can be set only for custom generic traffic. It is accessible via the button **Specify precisely**. It opens new window where the number of the movements for each hour can be set separately. Then, the window is confirmed via the **Apply** button. The text field **Movements/hour** then display irrelevant value.
+
+## Simulation panel
+
+[[images/startupC.jpg]]
+The Simulation panel displays other simulation settings. The current available options are:
+* **Simulation speed** - sets the simulation speed. The simulation speed is set in miliseconds per second, that means how long takes one simulation second. For example, value 250 means that 1 simulation second takes 250 real miliseconds, that is 4x time acceleration. Value 2000 means that one simulation second takes 2 real seconds, that is 1/2 speed acceleration. Value 1000 means that one simulation second takes 1 real-life second.
+* **Startup time** - sets at which time the simulation starts.
+* **Radar screen type** - chooses a kind of radar screen types. Currently developed is SDI - in this view, everything is placed in the one single window. In MDI view, every panel has its own window.
