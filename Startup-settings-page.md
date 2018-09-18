@@ -81,3 +81,8 @@ The Simulation panel displays other simulation settings. The current available o
 * **Simulation speed** - sets the simulation speed. The simulation speed is set in miliseconds per second, that means how long takes one simulation second. For example, value 250 means that 1 simulation second takes 250 real miliseconds, that is 4x time acceleration. Value 2000 means that one simulation second takes 2 real seconds, that is 1/2 speed acceleration. Value 1000 means that one simulation second takes 1 real-life second.
 * **Startup time** - sets at which time the simulation starts.
 * **Radar screen type** - chooses a kind of radar screen types. Currently developed is SDI - in this view, everything is placed in the one single window. In MDI view, every panel has its own window.
+
+## Bottom buttons overview
+The current startup settings can be saved using **Save** button at the bottom left corner of the window and loaded using **Load** button at the same place.
+
+If you would like to confirm your changes and apply them for the next simulation startup, use **Apply** button. If you would like to discart the changes and return to the last known startup settings, use **Discard changes** button.
