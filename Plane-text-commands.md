@@ -1,4 +1,9 @@
-This page describes text commands, which can be sent to the airplane.
+U n d e r    
+c o n s t r u c t i o n
+
+
+This page describes text commands which can be sent to the airplane.
+
 
 ## ATC switch commands
 
@@ -100,10 +105,30 @@ Example:
     EZY5495 SL 200
     EZY5495 SC
 
-### Commands used in the routing
+### Conditional and sequence commands
 
+### After altitude ...
+
+These commands says that the following command will be processed when the plane will pass the specified altitude.
+
+Syntax:
+
+    {callsign} AA <alt>
+    {callsign} AA <alt>+|-
+
+| Block | Meaning | Description |
+|---|---|---|
+| AA | After altitude ...  | Forces following commands are executed when exactly the specified altitude is being passed |
+| + | ... or above | The following commands are executed when the airplane is at the specified altitude or above |
+| - | ... or below | The following commands are executed when the airplane is at the specified altitude or below |
+
+| Variable | Meaning |
+|---|---|
+| alt | Target altitude, in hundred feets, e.g., "20" means 2000ft, "70" means 7000ft or FL70 |
+
+Example:
+
+    EZY5495 AA 40+ PD NASKI      // after altitude 4000ft or above proceed direct to NASKI
+
+### Routing supporting commands
 Following commands should be used only in SID/STAR/transition route specifications and should not be ordered to an airplane directly.
-
-## After altitude command
-
-This airplane is
