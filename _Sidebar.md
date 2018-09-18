@@ -12,7 +12,7 @@
 * [General message sending](General-information-about-sending-messages)
 * [ATC communication](ATC-communication)
   * [Runway check & maintenance](Runway-check-&-maintenance)
-* [Plane text commands](Plane text commands)
+* [Plane text commands](Plane-text-commands)
   * [Conditional & sequence commands](Conditional-&-sequence-commands)
 * [System communication](System-commands)
 
