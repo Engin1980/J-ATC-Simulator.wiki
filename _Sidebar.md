@@ -23,6 +23,9 @@
 * Commands
   * [After-commands](After-commands-principle-and-adjusting)
 
+* Other
+  * [Scoring system](Scoring-system)
+
 ### XML files content
 * [Fleet](Fleet-xml-file)
 * Traffic
