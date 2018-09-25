@@ -17,12 +17,12 @@ Negative:
 
 | Type | Condition | Points | Repeatable | Implemented |
 | ---- | --- | --- | --- | --- |
-| ARR | Hold pattern finished |  -3 | Y | Y |
-| DEP | Hold pattern finished | -10 | Y | Y |
+| ARR | Hold pattern finished |  -3/pattern | Y | Y |
+| DEP | Hold pattern finished | -10/pattern | Y | Y |
 | DEP | Leveled flight | -5 | N | Y |
 | ARR | Go-around not caused by the pilot | -10 | Y | Y |
 | ARR | Diverted by ATC when no active emergency | -15 | N | Y |
 | ARR | Diverted by pilot decision | -50 | N | Y |
-| - | Airprox (per second) | -1 | Y | Y |
-| - | MRVA underflown (per second) | -1 | Y | Y |
-| - | Prohibited area entered (per second) | -1 | Y | No, prohibited area checks are not implemented yet |
+| - | Airprox (per second) | -1/sec | Y | Y |
+| - | MRVA underflown (per second) | -1/sec | Y | Y |
+| - | Prohibited area entered (per second) | -1/sec | Y | No, prohibited area checks are not implemented yet |
