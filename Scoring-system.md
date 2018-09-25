@@ -20,3 +20,4 @@ Negative:
 | DEP | Leveled flight | -5 | N |
 | ARR | Go-around not caused by the pilot | -10 | Y |
 | ARR | Diverted when no active emergency | -50 | N |
+| - | Airprox (per second) | -1 | Y |
