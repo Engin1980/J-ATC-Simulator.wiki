@@ -1,38 +1,34 @@
 This page describes the startup settings window, which affects the startup settings for the simulation.
 
-The page contains a tab panel with four tabs.
+The page contains a tab panel with four tabs:
+* Airport, planes and fleets panel,
+* Weather panel,
+* Traffic panel,
+* Simulation panel.
 
-
-The *Source XML files* panel is used to load XML files later used to define startup settings. They are four main files:
-
-* **Traffic XML file** - defines custom traffic flowing through the simulation.
-* **Weather XML file** (in future) - defines custom weather sequence, which can be used in the simulation.
-
-The button **Load XML files** is used to load all the files at once. It is not possible to load the files separately.
-
-## Airport and Weather panel
+## Airport, planes and fleets panel
 [[images/startupA.jpg]]
 
 This panel is used to define the current simulation airport and customize the weather source.
 
 There are two sections:
 * Area
-   * **Select area** - defines __area-xml-file__ containing area used in the simulation. Area specifies the airports, which can be later selected. The **Load** button loads the selected file for further procesing.
-   * **Select airport** - this combo box offers the airports available for the simulation. When the window is displayed, the combo box contains the recently used airport. To see available airports, the area-xml-file must be loaded (see the previous section). Then, all the available airports in the area-xml-file are filled in the combo box.
+   * **Select area** - defines __area-xml-file__ containing area used in the simulation. Area specifies the airports, which can be later selected. The **Load** button loads the selected file for further processing.
+   * **Select airport** - this combo box offers the airports available for the simulation. When the window is displayed, the combo box contains the recently used airport. To see available airports, the _area-xml-file_ must be loaded (see the previous section). Then, all the available airports in the _area-xml-file_ are filled in the combo box.
 * Plane types and fleets
    * **Airplane types XML file** - defines known airplane types and their performance specifications.
    * **Company fleets XML file** - defines plane types used for specific companies.
-   * **Validate** button can be used to check the consistenci between airplane types and company fleets.
+   * **Validate** button can be used to check the consistency between airplane types and company fleets.
    
 ## Weather panel
 [[images/startupW.jpg]]
 
-* **Weather** - this block is used to choose the weather used during the simulation. The options are:
-  * **use real weather continuously downloaded from the web** - when this option is selected, the weather is updated automatically in the background of the simulation run.
-  * **use XML defined weather** (in future) - when this option is selected, the weather is updated according the specification defined in the weather-xml-file (see the previous section).
-  * **user-set weather** - when this option is selected, the fixed weather is used during the whole simulation time. 
-
-The user can specify:
+Weather panel is used to set up the weather for the simulation. It is divided into two sections.
+In the first section, source options are specified:
+* **Online weather from web ** - the simulation will download real-life weather from web sources.
+* **From file** - defines _weather-xml-file_ containing custom weather sequence, which can be used in the simulation.
+* __custom weather__ - defines that custom user weather specified below will be used.
+In the second section, the custom user weather is specified:
 * Wind direction - in the range 0-359. Ignored for calm wind.
 * Wind speed - wind speed in kts. Use 0 for calm wind.
 * Visibility - defines horizontal visibility in meters.
@@ -57,9 +53,8 @@ Global traffic settings are applied over any selected traffic. It is possible to
 ### Used traffic
 
 This panel defines the source of the traffic used to generate the flights in the simulation. There are three options.
-* **Use XML defined traffic** - here the user can select the traffic defined in the traffic-xml-file. This combo box is filled only after the traffic-xml-file is loaded.
-* **Defined by active airport** - here the user can select the traffic defined in the area-xml-file. This combo box is filled only after the area-xml-file is loaded.
-* **Use custom traffic** - when selected, the traffic defined in the following panel will be used.
+* __Load from file__ - here the user can select the traffic defined in the __traffic-xml-file__. 
+* __Use custom traffic__ - when selected, the traffic defined in the following panel will be used.
 
 ### Custom generic traffic settings
 
