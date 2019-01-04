@@ -11,6 +11,7 @@
 ### In-game communication
 * [General message sending](General-information-about-sending-messages)
 * [ATC communication](ATC-communication)
+  * [Advanced airplane switching](Advanced-airplane-switching)
   * [Runway check & maintenance](Runway-check-&-maintenance)
 * [Plane text commands](Plane-text-commands)
   * [Conditional & sequence commands](Conditional-&-sequence-commands)
